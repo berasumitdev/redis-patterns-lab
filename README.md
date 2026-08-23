@@ -1,4 +1,4 @@
-# redis-patterns-lab
+# Redis design patterns
 
 Hands-on Redis patterns for backend system - each folder is a standalone drill pairing a Redis technique with the system design problem it solves.
 
